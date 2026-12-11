@@ -32,6 +32,6 @@
 - 注音、部首、筆畫、解釋：翰林國語四上教師手冊各課「生字教學」表。
 - 部首照手冊，有幾個和教育部辭典不同：萬（禸部）、章（音部）、珊、瑚（玉部）。
 - 每個字的第一個詞例照手冊，其餘詞例和填空句是自編的。
-- 筆順動畫：Hanzi Writer（hanzi-writer-data）。「溼」「汙」沒有筆順資料，示範時改顯示楷體大字。
+- 筆順動畫：Hanzi Writer 播放器，字形和筆順用教育部標準字體（g0v/zh-stroke-data，CC BY-SA 3.0 TW），跟課本一致（例：「珊」右邊是「冊」）。只有「凝」沒有標準字體資料，沿用 hanzi-writer-data。
 
 姊妹版：[國語一上（南一）](https://weiduck.github.io/word-aquarium-1a/)｜[國語六上（南一）](https://weiduck.github.io/word-aquarium-6a/)
