@@ -34,4 +34,4 @@
 - 每個字的第一個詞例照手冊，其餘詞例和填空句是自編的。
 - 筆順動畫：Hanzi Writer（hanzi-writer-data）。「溼」「汙」沒有筆順資料，示範時改顯示楷體大字。
 
-姊妹版：[國語六上（南一）](https://weiduck.github.io/word-aquarium-6a/)
+姊妹版：[國語一上（南一）](https://weiduck.github.io/word-aquarium-1a/)｜[國語六上（南一）](https://weiduck.github.io/word-aquarium-6a/)
